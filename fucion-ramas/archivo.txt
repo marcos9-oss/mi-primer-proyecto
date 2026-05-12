@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+sol 
+=======
+panela
+>>>>>>> master
